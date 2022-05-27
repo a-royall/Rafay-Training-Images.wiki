@@ -1,5 +1,7 @@
 Welcome to the Rafay-Training-Images wiki!
-![Screen Shot 2022-05-27 at 9 03 58 AM](https://user-images.githubusercontent.com/103145004/170715209-daca4a46-c09c-41e9-a0e9-e59f8f36f519.png)
+![Screen Shot 2022-05-27 at 9 03 58 AM](https://user-images.githubusercontent.co
+![Screen Shot 2022-05-27 at 9 49 50 AM](https://user-images.githubusercontent.com/103145004/170723839-da7d89db-c0e4-4c9d-a0f0-749b6f44f916.png)
+m/103145004/170715209-daca4a46-c09c-41e9-a0e9-e59f8f36f519.png)
 ![switch_project](https://user-images.githubusercontent.com/103145004/170715245-8435670c-97e5-49dc-9223-f42e01c423e6.png)
 <img width="1261" alt="specify_type" src="https://user-images.githubusercontent.com/103145004/170715261-85a5b322-1127-4152-bcf0-851033899129.png">
 <img width="877" alt="cluster_settings" src="https://user-images.githubusercontent.com/103145004/170715315-066f09eb-2c41-49e4-8d2b-0218704ca078.png">
