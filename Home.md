@@ -4,4 +4,5 @@ Welcome to the Rafay-Training-Images wiki!
 <img width="1261" alt="specify_type" src="https://user-images.githubusercontent.com/103145004/170715261-85a5b322-1127-4152-bcf0-851033899129.png">
 <img width="877" alt="cluster_settings" src="https://user-images.githubusercontent.com/103145004/170715315-066f09eb-2c41-49e4-8d2b-0218704ca078.png">
 <img width="1218" alt="download_bootstrap" src="https://user-images.githubusercontent.com/103145004/170715329-8a5f7879-f204-4f6a-8443-8185d4c1a2f8.png">
+<img width="1207" alt="import_success" src="https://user-images.githubusercontent.com/103145004/170718001-a395d186-0be0-46a2-9a8b-de05e95e321d.png">
 
